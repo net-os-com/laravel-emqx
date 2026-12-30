@@ -23,7 +23,7 @@
         "illuminate/contracts": "^12.0||^13.0",
         "illuminate/http": "^12.0||^13.0",
         "illuminate/support": "^12.0||^13.0",
-        "php-mqtt/client": "^2.3",
+        "php-mqtt/client": "^3.0",
         "spatie/laravel-package-tools": "^1.16"
     },
     "require-dev": {
